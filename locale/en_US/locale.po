@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-05-21T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-05-21T00:00:00+00:00\n"
+"Language: en_US\n"
+
+msgid "plugins.generic.crossrefSelectAll.displayName"
+msgstr "Crossref Select All"
+
+msgid "plugins.generic.crossrefSelectAll.description"
+msgstr "Adds \"Select All\" and \"Deselect All\" buttons to the Crossref XML Export Plugin page."
+
+msgid "plugins.generic.crossrefSelectAll.selectAll"
+msgstr "Select All"
+
+msgid "plugins.generic.crossrefSelectAll.deselectAll"
+msgstr "Deselect All"
